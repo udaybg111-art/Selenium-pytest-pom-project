@@ -4,7 +4,7 @@ Selenium Pytest POM Automation Framework
 
 A web automation testing framework built using Selenium WebDriver, Python, Pytest, and the Page Object Model (POM) design pattern.
 
-The framework automates login functionality and validates positive and negative login scenarios for the SauceDemo web application.
+The framework automates the login functionality of the SauceDemo web application and validates both positive and negative login scenarios.
 
 🛠️ Technologies Used
 
@@ -43,27 +43,27 @@ Selenium-pytest-pom-project/
 
 The framework covers:
 
-* Valid login
-* Invalid username and password
-* Locked-out user
-* Empty credentials
-* Parameterized invalid login data
+* ✅ Valid login
+* ✅ Invalid username and password
+* ✅ Locked-out user
+* ✅ Empty credentials
+* ✅ Parameterized invalid login data
 
 ⚙️ Setup
 
-Clone the repository and install the required dependencies:
+Install the required dependencies:
 
 pip install -r requirements.txt
 
 ▶️ Run Tests
 
-Run the complete test suite using:
+Run the complete test suite:
 
 pytest -v
 
 📊 Generate HTML Report
 
-Generate an HTML test report using:
+Generate a detailed HTML test report:
 
 pytest -v --html=reports/report.html --self-contained-html
 
@@ -83,7 +83,10 @@ Screenshots are saved in the screenshots/ directory.
 * Separate test data and configuration
 * Automatic failure screenshots
 * HTML test reporting
+* Clean and maintainable test structure
 
 👨‍💻 Author
+
+Uday B G
 
 QA Automation Testing Portfolio Project
