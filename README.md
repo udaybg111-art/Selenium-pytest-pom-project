@@ -17,6 +17,7 @@ The framework automates the login functionality of the SauceDemo web application
 
 📂 Project Structure
 
+```
 Selenium-pytest-pom-project/
 │
 ├── pages/
