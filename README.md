@@ -39,6 +39,7 @@ Selenium-pytest-pom-project/
 ├── pytest.ini
 ├── .gitignore
 └── README.md
+```
 
 🧪 Test Scenarios
 
